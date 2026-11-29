@@ -19,6 +19,14 @@ For example, correct the target file name in an earlier prompt. The next turn st
 
 ![](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/install.png)
 
+Install from npm with DSH’s `web` profile.
+
+```sh
+dsh plugin --profile web add @hellonil/dsh-rollback
+```
+
+Alternatively, install the GitHub Release package.
+
 ```sh
 dsh plugin --profile web add https://github.com/hellonil/dsh-rollback/releases/download/v0.1.0/deepseek-ai-dsh-rollback-0.1.0.tgz
 ```
@@ -30,7 +38,7 @@ Requires DeepSeek Harness `0.2.3-alpha.2`. Open **Plugins** in DSH Web, enable t
 
 ```sh
 npm pack
-dsh plugin --profile web add ./deepseek-ai-dsh-rollback-0.1.0.tgz
+dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.0.tgz
 ```
 
 </details>

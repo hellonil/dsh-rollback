@@ -52,7 +52,7 @@ async function harness(options: { jobs?: boolean; jobStopTimeoutMs?: number } = 
   ctx.loader.builtins.include = Include
   const modules = new Map<string, unknown>([
     ['@deepseek-ai/dsh-agent-loop', AgentLoop],
-    ['@deepseek-ai/dsh-rollback', RollbackService],
+    ['@hellonil/dsh-rollback', RollbackService],
     ['@deepseek-ai/dsh-jobs-local', LocalJobRegistry],
     ['@deepseek-ai/dsh-tool-jobs', ToolJobs],
   ])
@@ -69,7 +69,7 @@ async function harness(options: { jobs?: boolean; jobStopTimeoutMs?: number } = 
   const composition = [
     "- name: '@deepseek-ai/dsh-agent-loop'\n  config:\n    agents: []",
     ...(options.jobs === true ? ["- name: '@deepseek-ai/dsh-jobs-local'", "- name: '@deepseek-ai/dsh-tool-jobs'\n  config:\n    completionDelivery: quiet"] : []),
-    `- name: '@deepseek-ai/dsh-rollback'\n  config:\n    jobStopTimeoutMs: ${options.jobStopTimeoutMs ?? 10_000}`,
+    `- name: '@hellonil/dsh-rollback'\n  config:\n    jobStopTimeoutMs: ${options.jobStopTimeoutMs ?? 10_000}`,
   ]
   await writeFile(path, composition.join('\n') + '\n')
   await ctx.loader.create({ name: 'cordis:include', config: { path: pathToFileURL(path).href } })

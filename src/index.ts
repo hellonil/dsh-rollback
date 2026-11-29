@@ -6,7 +6,7 @@
  * brief restart marker instead of an empty wire message, and its
  * `message.source` carries the reset start so the `rollback` projection can
  * fold the transcript-hiding interval. No new session event discriminant.
- * @module @deepseek-ai/dsh-rollback
+ * @module @hellonil/dsh-rollback
  */
 
 import { z } from 'zod'
@@ -88,12 +88,12 @@ const browserEditRequest = z.strictObject({
 export type BrowserEditRequest = z.infer<typeof browserEditRequest>
 
 const browserEditContribution: TypertContribution = {
-  package: '@deepseek-ai/dsh-rollback',
+  package: '@hellonil/dsh-rollback',
   face: 'host',
   schemas: [],
   model: { services: [], events: [], objects: [] },
   invocations: [{
-    id: '@deepseek-ai/dsh-rollback#rollback/edit',
+    id: '@hellonil/dsh-rollback#rollback/edit',
     service: 'rollback',
     namespace: 'rollback',
     method: 'edit',

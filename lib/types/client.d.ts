@@ -4,7 +4,7 @@
  * discipline), so `./client` projects the same single-source content
  * `./types` serves to host consumers — zero duplication.
  *
- * @module @deepseek-ai/dsh-rollback/client
+ * @module @hellonil/dsh-rollback/client
  */
 export type * from './types.ts';
 //# sourceMappingURL=client.d.ts.map

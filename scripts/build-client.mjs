@@ -7,7 +7,7 @@ const root = fileURLToPath(new URL('..', import.meta.url))
 const esbuild = process.argv[2] === undefined
   ? createRequire(import.meta.url)('esbuild')
   : createRequire(import.meta.url)(resolve(process.argv[2]))
-const id = '@deepseek-ai/dsh-rollback'
+const id = '@hellonil/dsh-rollback'
 const { outputFiles: [bundle] } = await esbuild.build({
   absWorkingDir: root,
   entryPoints: ['src/client.tsx'],

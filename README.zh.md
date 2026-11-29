@@ -19,6 +19,14 @@
 
 ![](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/install.png)
 
+通过 npm 安装到 DSH 的 `web` 配置。
+
+```sh
+dsh plugin --profile web add @hellonil/dsh-rollback
+```
+
+也可以安装 GitHub Release 安装包。
+
 ```sh
 dsh plugin --profile web add https://github.com/hellonil/dsh-rollback/releases/download/v0.1.0/deepseek-ai-dsh-rollback-0.1.0.tgz
 ```
@@ -30,7 +38,7 @@ dsh plugin --profile web add https://github.com/hellonil/dsh-rollback/releases/d
 
 ```sh
 npm pack
-dsh plugin --profile web add ./deepseek-ai-dsh-rollback-0.1.0.tgz
+dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.0.tgz
 ```
 
 </details>

@@ -1,8 +1,7 @@
 {
-  "name": "@deepseek-ai/dsh-rollback",
+  "name": "@hellonil/dsh-rollback",
   "description": "Roll back the conversation to a selected user message, edit it, and send it again.",
   "version": "0.1.0",
-  "private": true,
   "icon": "./icon.svg",
   "type": "module",
   "main": "lib/index.js",
@@ -106,5 +105,9 @@
   "homepage": "https://github.com/hellonil/dsh-rollback#readme",
   "bugs": {
     "url": "https://github.com/hellonil/dsh-rollback/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }
