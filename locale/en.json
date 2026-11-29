@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation editing",
+    "description": "Roll back the conversation to a selected user message, edit it, and send it again."
+  }
+}

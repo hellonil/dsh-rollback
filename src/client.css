@@ -1,0 +1,102 @@
+.dsh-rollback-pencil {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(28px + var(--dsh-content-font-delta, 0px));
+  height: calc(28px + var(--dsh-content-font-delta, 0px));
+  padding: 0;
+  border: 0;
+  border-radius: var(--dsw-radius-sm);
+  background: transparent;
+  color: var(--dsw-alias-label-tertiary);
+  cursor: pointer;
+}
+
+.dsh-rollback-pencil svg {
+  width: calc(16px + var(--dsh-content-font-delta, 0px));
+  height: calc(16px + var(--dsh-content-font-delta, 0px));
+}
+
+.dsh-rollback-pencil:hover:not([aria-disabled='true']) {
+  background: var(--dsw-alias-interactive-bg-hover);
+  color: var(--dsw-alias-label-primary);
+}
+
+.dsh-rollback-pencil[aria-disabled='true'] {
+  opacity: .5;
+  cursor: default;
+}
+
+[data-dsh-rollback-editing] {
+  align-self: stretch;
+  max-width: none;
+}
+
+[data-dsh-rollback-editing] > [data-message-bubble],
+[data-clock="start"][data-dsh-rollback-editing] {
+  display: none;
+}
+
+.dsh-rollback-editor {
+  box-sizing: border-box;
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border-radius: var(--dsw-radius-lg);
+  background: var(--dsw-alias-bg-layer-1);
+  color: var(--dsw-alias-label-primary);
+}
+
+.dsh-rollback-editor textarea {
+  box-sizing: border-box;
+  display: block;
+  field-sizing: content;
+  width: 100%;
+  min-width: 0;
+  min-height: 5em;
+  max-height: 35vh;
+  resize: vertical;
+  padding: 10px 12px;
+  border: var(--dsh-hairline-width, 0.5px) solid var(--dsw-alias-border-l2);
+  border-radius: var(--dsw-radius-md);
+  background: var(--dsw-alias-bg-base);
+  color: inherit;
+  font: inherit;
+}
+
+.dsh-rollback-editor textarea:focus-visible {
+  outline: 2px solid var(--dsw-alias-state-business-primary);
+  outline-offset: -2px;
+}
+
+.dsh-rollback-editor footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+}
+
+.dsh-rollback-editor p {
+  flex: 1 1 14rem;
+  margin: 0;
+  color: var(--dsw-alias-label-secondary);
+  font-size: var(--dsh-content-font-size-secondary, 13px);
+  overflow-wrap: anywhere;
+}
+
+.dsh-rollback-editor p[role='alert'] { color: var(--dsw-alias-state-error-primary); }
+
+.dsh-rollback-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-inline-start: auto;
+}
+
+@media (pointer: coarse) {
+  .dsh-rollback-editor textarea { font-size: max(16px, 1em); }
+}
