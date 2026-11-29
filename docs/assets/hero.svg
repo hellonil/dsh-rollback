@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="318" viewBox="0 0 1200 318" role="img" aria-labelledby="title description">
+<title id="title">dsh-rollback</title><desc id="description">An edit replaces the rest of a conversation from the selected message.</desc>
+<rect width="1200" height="318" rx="22" fill="#182128"/>
+ <path d="M102 229H1044" stroke="#647583" stroke-width="3"/>
+ <path d="M499 229C557 228 562 134 632 134H1064" fill="none" stroke="#ffa275" stroke-width="4"/>
+ <path d="M1039 119L1064 134L1039 149" fill="none" stroke="#ffa275" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M499 229H1044" stroke="#182128" stroke-width="8"/><path d="M515 229H1052" stroke="#788492" stroke-width="3" stroke-dasharray="9 12"/>
+ <circle cx="151" cy="229" r="10" fill="#788492"/><circle cx="305" cy="229" r="10" fill="#788492"/>
+ <circle cx="499" cy="229" r="34" fill="#182128" stroke="#ffa275" stroke-width="3"/>
+ <path d="M486 242l4-16 17-17 8 8-17 17zM503 213l8 8" fill="none" stroke="#ffa275" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="691" cy="134" r="8" fill="#ffa275"/><circle cx="856" cy="134" r="8" fill="#ffa275"/>
+ <g font-family="Menlo, monospace" font-size="21" fill="#bbc2c7"><text x="94" y="276">Earlier context</text><text x="438" y="290" fill="#ffa275">Edit prompt</text><text x="757" y="276">Replaced tail</text><text x="746" y="101" fill="#ffa275">Send again</text></g><text x="83" y="129" fill="#f3eee4" font-family="system-ui, sans-serif" font-weight="750" font-size="84" letter-spacing="-4">dsh-rollback</text>
+</svg>

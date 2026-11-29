@@ -32,7 +32,8 @@
     "lib/types/**/*.d.ts",
     "lib/client.js",
     "README.zh.md",
-    "docs/assets/*.png"
+    "docs/assets/*.png",
+    "docs/assets/*.svg"
   ],
   "dsh": {
     "bundle": {
@@ -94,5 +95,16 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/hellonil/dsh-rollback.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "rollback",
+    "conversation",
+    "prompt-editing"
+  ],
+  "homepage": "https://github.com/hellonil/dsh-rollback#readme",
+  "bugs": {
+    "url": "https://github.com/hellonil/dsh-rollback/issues"
   }
 }
