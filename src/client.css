@@ -22,6 +22,11 @@
   color: var(--dsw-alias-label-primary);
 }
 
+.dsh-rollback-pencil:focus-visible {
+  outline: 2px solid var(--dsw-alias-state-business-primary, Highlight);
+  outline-offset: 2px;
+}
+
 .dsh-rollback-pencil[aria-disabled='true'] {
   opacity: .5;
   cursor: default;
@@ -49,6 +54,10 @@
   color: var(--dsw-alias-label-primary);
 }
 
+.dsh-rollback-editor label {
+  font-weight: 600;
+}
+
 .dsh-rollback-editor textarea {
   box-sizing: border-box;
   display: block;
@@ -58,16 +67,17 @@
   min-height: 5em;
   max-height: 35vh;
   resize: vertical;
-  padding: 10px 12px;
+  padding: 12px 14px;
   border: var(--dsh-hairline-width, 0.5px) solid var(--dsw-alias-border-l2);
   border-radius: var(--dsw-radius-md);
   background: var(--dsw-alias-bg-base);
   color: inherit;
   font: inherit;
+  line-height: 1.5;
 }
 
-.dsh-rollback-editor textarea:focus-visible {
-  outline: 2px solid var(--dsw-alias-state-business-primary);
+.dsh-rollback-editor textarea:focus {
+  outline: 2px solid var(--dsw-alias-state-business-primary, Highlight);
   outline-offset: -2px;
 }
 
@@ -79,8 +89,14 @@
   gap: 8px 12px;
 }
 
+.dsh-rollback-guidance {
+  display: grid;
+  flex: 1 1 20rem;
+  min-width: 0;
+  gap: 4px;
+}
+
 .dsh-rollback-editor p {
-  flex: 1 1 14rem;
   margin: 0;
   color: var(--dsw-alias-label-secondary);
   font-size: var(--dsh-content-font-size-secondary, 13px);

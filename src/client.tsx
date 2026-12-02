@@ -97,7 +97,12 @@ function Editor({ initial, submit, running, close, t }: {
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState<string>()
   const [committed, setCommitted] = useState(false)
+  const textarea = useRef<HTMLTextAreaElement>(null)
+  const editorId = useId()
   const noticeId = useId()
+  const shortcutsId = useId()
+  const errorId = useId()
+  const showShortcuts = !saving && !committed && !running
   const inFlight = useRef(false)
   const composition = useRef<ReturnType<typeof observeComposition>>()
   useEffect(() => {
@@ -108,6 +113,8 @@ function Editor({ initial, submit, running, close, t }: {
   const send = async () => {
     if (inFlight.current || committed || running || draft.trim() === '') return
     inFlight.current = true
+    // The controls lose focus when disabled. Keep focus inside the editor.
+    textarea.current?.focus({ preventScroll: true })
     setSaving(true)
     setError(undefined)
     try {
@@ -124,7 +131,7 @@ function Editor({ initial, submit, running, close, t }: {
       setSaving(false)
     }
   }
-  return <form className="dsh-rollback-editor" aria-label={t('edit')} aria-busy={saving}
+  return <form className="dsh-rollback-editor" aria-label={t('edit')}
     onSubmit={event => { event.preventDefault(); void send() }}
     onKeyDown={event => {
       if (composition.current?.guards(event.nativeEvent) || event.key !== 'Escape') return
@@ -132,7 +139,10 @@ function Editor({ initial, submit, running, close, t }: {
       event.preventDefault()
       if (!inFlight.current) close(true)
     }}>
-    <textarea autoFocus aria-label={t('edit')} aria-describedby={noticeId} rows={3} value={draft} readOnly={saving || committed}
+    <label htmlFor={editorId}>{t('edit')}</label>
+    <textarea ref={textarea} id={editorId} autoFocus aria-describedby={
+      [noticeId, showShortcuts ? shortcutsId : undefined, error ? errorId : undefined].filter(Boolean).join(' ')
+    } rows={3} value={draft} readOnly={saving || committed}
       onChange={event => setDraft(event.target.value)}
       onKeyDown={event => {
         if (event.key !== 'Enter') return
@@ -141,13 +151,16 @@ function Editor({ initial, submit, running, close, t }: {
         event.preventDefault()
         if (!event.repeat) void send()
       }} />
-    {error && <p role="alert">{error}</p>}
+    {error && <p id={errorId} role="alert">{error}</p>}
     <footer>
-      <p id={noticeId}>{t(running && !saving ? 'busy' : 'notice')}</p>
+      <div className="dsh-rollback-guidance">
+        <p id={noticeId} role="status">{t(saving ? 'saving' : running ? 'busy' : 'notice')}</p>
+        {showShortcuts && <p id={shortcutsId}>{t('shortcuts')}</p>}
+      </div>
       <div className="dsh-rollback-controls">
-        <Button variant="outline" disabled={saving} onClick={() => close(true)}>{t('cancel')}</Button>
+        <Button type="button" variant="outline" disabled={saving} onClick={() => close(true)}>{t('cancel')}</Button>
         <Button type="submit" variant="primary" disabled={saving || committed || running || draft.trim() === ''}>
-          {t(saving ? 'saving' : 'send')}
+          {t('send')}
         </Button>
       </div>
     </footer>

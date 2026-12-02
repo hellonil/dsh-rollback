@@ -8,7 +8,9 @@ Edit a sent prompt and restart the same DeepSeek Harness conversation from that 
 
 ## Quick example
 
-![](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/example.png)
+![DeepSeek Harness conversation with Rollback’s inline message editor open](./docs/assets/screenshots/app-window.webp)
+
+![Rollback prompt editor showing Cancel and Send again](./docs/assets/screenshots/feature-closeup.webp)
 
 1. Click the pencil next to **Copy** on a user message.
 2. Revise the prompt and select **Send again**. Choose **Cancel** or press `Esc` to discard the draft.
@@ -16,8 +18,6 @@ Edit a sent prompt and restart the same DeepSeek Harness conversation from that 
 For example, correct the target file name in an earlier prompt. The next turn starts from the corrected prompt with the earlier chat context and original attachments.
 
 ## Installation
-
-![](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/install.png)
 
 Install from npm with DSH’s `web` profile.
 
@@ -28,24 +28,22 @@ dsh plugin --profile web add @hellonil/dsh-rollback
 Alternatively, install the GitHub Release package.
 
 ```sh
-dsh plugin --profile web add https://github.com/hellonil/dsh-rollback/releases/download/v0.1.0/deepseek-ai-dsh-rollback-0.1.0.tgz
+dsh plugin --profile web add https://github.com/hellonil/dsh-rollback/releases/download/v0.1.1/hellonil-dsh-rollback-0.1.1.tgz
 ```
 
-Requires DeepSeek Harness `0.2.3-alpha.2`. Open **Plugins** in DSH Web, enable the bundle if needed, and refresh.
+Supports DeepSeek Harness `0.2.2-rc.5` and `0.2.3-alpha.2`. Open **Plugins** in DSH Web, enable the bundle if needed, and refresh.
 
 <details>
 <summary>Install from a local checkout</summary>
 
 ```sh
 npm pack
-dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.0.tgz
+dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.1.tgz
 ```
 
 </details>
 
 ## Data and compatibility
-
-![](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/behavior.png)
 
 The replacement runs in the same session. The old tail disappears from visible chat and model context. The raw session log retains the original events for replay.
 
@@ -59,8 +57,6 @@ The plugin checks for active agents and children, then waits for running jobs ow
 </details>
 
 ## Development and license
-
-![](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/develop.png)
 
 Install the development dependencies. Set `DSH_SOURCE_ROOT` to a built checkout of the matching DSH version. Run `pnpm run build:host` and `pnpm run build:client`.
 

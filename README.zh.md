@@ -8,7 +8,9 @@
 
 ## 使用示例
 
-![](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/example.png)
+![DeepSeek Harness 完整窗口，显示 Rollback 的消息编辑界面](./docs/assets/screenshots/app-window.webp)
+
+![Rollback 消息编辑器特写，显示取消和重新发送按钮](./docs/assets/screenshots/feature-closeup.webp)
 
 1. 点击用户消息旁、复制按钮附近的铅笔图标。
 2. 修改提示词，点击「重新发送」。点击「取消」或按 `Esc` 可放弃草稿。
@@ -16,8 +18,6 @@
 例如，将较早一条提示词里的文件名改对。下一轮会从修正后的提示词继续，并保留该消息之前的聊天上下文与原附件。
 
 ## 安装
-
-![](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/install.png)
 
 通过 npm 安装到 DSH 的 `web` 配置。
 
@@ -28,24 +28,22 @@ dsh plugin --profile web add @hellonil/dsh-rollback
 也可以安装 GitHub Release 安装包。
 
 ```sh
-dsh plugin --profile web add https://github.com/hellonil/dsh-rollback/releases/download/v0.1.0/deepseek-ai-dsh-rollback-0.1.0.tgz
+dsh plugin --profile web add https://github.com/hellonil/dsh-rollback/releases/download/v0.1.1/hellonil-dsh-rollback-0.1.1.tgz
 ```
 
-适用 DeepSeek Harness `0.2.3-alpha.2`。在 DSH Web 的「插件」中按需启用组合包，然后刷新页面。
+支持 DeepSeek Harness `0.2.2-rc.5` 和 `0.2.3-alpha.2`。在 DSH Web 的「插件」中按需启用组合包，然后刷新页面。
 
 <details>
 <summary>从本地检出安装</summary>
 
 ```sh
 npm pack
-dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.0.tgz
+dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.1.tgz
 ```
 
 </details>
 
 ## 数据与兼容性
-
-![](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/behavior.png)
 
 编辑在同一个会话里生效。被替换的后续内容会从可见聊天和模型上下文中隐藏，原始会话日志仍保留这些事件供重放。
 
@@ -59,8 +57,6 @@ dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.0.tgz
 </details>
 
 ## 开发与许可
-
-![](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/develop.png)
 
 安装开发依赖，将 `DSH_SOURCE_ROOT` 指向同版本且已构建的 DSH 源码检出目录，然后执行 `pnpm run build:host` 和 `pnpm run build:client`。
 
