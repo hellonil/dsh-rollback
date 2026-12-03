@@ -1,7 +1,7 @@
 {
   "name": "@hellonil/dsh-rollback",
   "description": "Roll back the conversation to a selected user message, edit it, and send it again.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "./icon.svg",
   "type": "module",
   "main": "lib/index.js",
@@ -33,6 +33,7 @@
     "README.zh.md",
     "docs/assets/hero.png",
     "docs/assets/hero.svg",
+    "docs/assets/hero.gif",
     "screenshots.json",
     "docs/assets/screenshots/app-window.webp",
     "docs/assets/screenshots/feature-closeup.webp"

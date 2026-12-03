@@ -4,7 +4,9 @@
 
 编辑 DeepSeek Harness 中已经发送的提示词，从这条消息重新开始同一个会话。原消息附件和工作区文件会保留。
 
-![回退示意图，展示编辑位置、被替换的后续内容和重发后的会话走向](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/hero.png)
+![旧回复被隐藏，新回复从编辑点分出，仍在同一会话中](./docs/assets/hero.gif)
+
+[静态示意图](./docs/assets/hero.svg)
 
 ## 使用示例
 
@@ -25,7 +27,7 @@
 dsh plugin --profile web add @hellonil/dsh-rollback
 ```
 
-也可以安装 GitHub Release 安装包。
+也可以从 GitHub Releases 安装上一版本（`0.1.1`）。
 
 ```sh
 dsh plugin --profile web add https://github.com/hellonil/dsh-rollback/releases/download/v0.1.1/hellonil-dsh-rollback-0.1.1.tgz
@@ -38,7 +40,7 @@ dsh plugin --profile web add https://github.com/hellonil/dsh-rollback/releases/d
 
 ```sh
 npm pack
-dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.1.tgz
+dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.2.tgz
 ```
 
 </details>

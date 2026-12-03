@@ -4,7 +4,9 @@ English · [简体中文](https://github.com/hellonil/dsh-rollback/blob/main/REA
 
 Edit a sent prompt and restart the same DeepSeek Harness conversation from that message. The original attachments and workspace files stay in place.
 
-![Rollback diagram showing the edited prompt, the replaced tail, and the new branch after resending](https://raw.githubusercontent.com/hellonil/dsh-rollback/main/docs/assets/hero.png)
+![The old reply is hidden and a new reply branches from the edited prompt in the same chat](./docs/assets/hero.gif)
+
+[Static diagram](./docs/assets/hero.svg)
 
 ## Quick example
 
@@ -25,7 +27,7 @@ Install from npm with DSH’s `web` profile.
 dsh plugin --profile web add @hellonil/dsh-rollback
 ```
 
-Alternatively, install the GitHub Release package.
+Alternatively, install the previous version (`0.1.1`) from GitHub Releases.
 
 ```sh
 dsh plugin --profile web add https://github.com/hellonil/dsh-rollback/releases/download/v0.1.1/hellonil-dsh-rollback-0.1.1.tgz
@@ -38,7 +40,7 @@ Supports DeepSeek Harness `0.2.2-rc.5` and `0.2.3-alpha.2`. Open **Plugins** in 
 
 ```sh
 npm pack
-dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.1.tgz
+dsh plugin --profile web add ./hellonil-dsh-rollback-0.1.2.tgz
 ```
 
 </details>

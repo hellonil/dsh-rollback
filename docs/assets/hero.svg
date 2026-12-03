@@ -1,13 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="318" viewBox="0 0 1200 318" role="img" aria-labelledby="title description">
-<title id="title">dsh-rollback</title><desc id="description">An edit replaces the rest of a conversation from the selected message.</desc>
-<rect width="1200" height="318" rx="22" fill="#182128"/>
- <path d="M102 229H1044" stroke="#647583" stroke-width="3"/>
- <path d="M499 229C557 228 562 134 632 134H1064" fill="none" stroke="#ffa275" stroke-width="4"/>
- <path d="M1039 119L1064 134L1039 149" fill="none" stroke="#ffa275" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M499 229H1044" stroke="#182128" stroke-width="8"/><path d="M515 229H1052" stroke="#788492" stroke-width="3" stroke-dasharray="9 12"/>
- <circle cx="151" cy="229" r="10" fill="#788492"/><circle cx="305" cy="229" r="10" fill="#788492"/>
- <circle cx="499" cy="229" r="34" fill="#182128" stroke="#ffa275" stroke-width="3"/>
- <path d="M486 242l4-16 17-17 8 8-17 17zM503 213l8 8" fill="none" stroke="#ffa275" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
- <circle cx="691" cy="134" r="8" fill="#ffa275"/><circle cx="856" cy="134" r="8" fill="#ffa275"/>
- <g font-family="Menlo, monospace" font-size="21" fill="#bbc2c7"><text x="94" y="276">Earlier context</text><text x="438" y="290" fill="#ffa275">Edit prompt</text><text x="757" y="276">Replaced tail</text><text x="746" y="101" fill="#ffa275">Send again</text></g><text x="83" y="129" fill="#f3eee4" font-family="system-ui, sans-serif" font-weight="750" font-size="84" letter-spacing="-4">dsh-rollback</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="455" viewBox="0 0 1200 455" role="img" aria-labelledby="title desc">
+<title id="title">dsh-rollback — Same chat, new reply</title>
+<desc id="desc">Earlier messages stay. The old reply is hidden when an earlier prompt is edited and resent, and a new reply continues in the same session.</desc>
+<rect width="1200" height="455" rx="27" fill="#F2F3FF"/>
+<g font-family="system-ui, sans-serif">
+<rect x="63" y="55" width="64" height="64" rx="18" fill="#E1E5FF"/>
+<g transform="translate(59 51) scale(2)">
+<rect x="8" y="10" width="16" height="3" rx="1.5" fill="#5B6CFF"/><rect x="8" y="16" width="11" height="3" rx="1.5" fill="#8AA0FF"/>
+<path d="M23 23.5H14.2C12.3 23.5 10.8 22 10.8 20.1V19m8.6 1.4 3.8 3.1-3.8 3.1" fill="none" stroke="#3D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="147" y="112" font-size="76" font-weight="750" letter-spacing="-3" fill="#19204A">dsh-rollback</text>
+<text x="65" y="167" font-size="37" font-weight="550" fill="#505B7B">Edit an earlier prompt. Stay in the same chat.</text>
+<path d="M64 194H1136" stroke="#D2D8F3" stroke-width="2"/>
+<path d="M318 313h78" stroke="#65729B" stroke-width="5"/>
+<circle cx="354" cy="313" r="7" fill="#65729B"/>
+<rect x="64" y="264" width="255" height="98" rx="19" fill="#FFFFFF" stroke="#CFD5EF" stroke-width="2"/>
+<text x="86" y="307" font-size="34" font-weight="700" fill="#19204A">Earlier chat</text>
+<text x="86" y="342" font-size="28" fill="#505B7B">Unchanged</text>
+<g id="hidden">
+<path d="M690 313C752 313 750 266 810 266h16" fill="none" stroke="#7B85A4" stroke-width="5" stroke-dasharray="10 9"/>
+<rect x="825" y="223" width="311" height="86" rx="18" fill="#ECEEFA" stroke="#8993B3" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="846" y="279" font-size="33" font-weight="650" fill="#505B7B">Old reply hidden</text>
+</g>
+<g id="new-path">
+<path d="M690 313C752 313 750 370 810 370h16" fill="none" stroke="#3D4ED8" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g id="new-reply">
+<rect x="825" y="327" width="311" height="86" rx="18" fill="#E1E5FF" stroke="#3D4ED8" stroke-width="2"/>
+<text x="846" y="383" font-size="36" font-weight="720" fill="#283AB9">New reply</text>
+</g>
+<g id="edited">
+<rect x="395" y="264" width="296" height="98" rx="19" fill="#FFFFFF" stroke="#3D4ED8" stroke-width="3"/>
+<text x="414" y="304" font-size="31" font-weight="700" fill="#283AB9">Edited prompt</text>
+<text x="414" y="343" font-size="33" font-family="Menlo, monospace" fill="#283AB9">final.md</text>
+<path d="m635 326 3-11 14-14 8 8-14 14zM649 304l8 8" fill="none" stroke="#3D4ED8" stroke-width="3" stroke-linejoin="round"/>
+</g>
+</g></svg>
